@@ -1,0 +1,1 @@
+!function(){window.Transparency=Ember.Application.create()}(),function(){Transparency.ApplicationAdapter=DS.FixtureAdapter}(),function(){Transparency.ApplicationRoute=Ember.Route.extend({model:function(){return["red","yellow","blue"]}})}(),function(){Transparency.Router.map(function(){})}();
