@@ -1,0 +1,106 @@
+$icon-font-path: "../styles/fonts/"; // Change the path to the fonts
+@import "bootstrap-sass-official/vendor/assets/stylesheets/bootstrap";
+@import url(http://fonts.googleapis.com/css?family=Source+Sans+Pro:200,300,400);
+
+@import 'heartbeat';
+
+/* Put your CSS here */
+html, body {
+    margin: 0px 0;
+    height: 100%;
+    font-family: Source Sans Pro, Sans serif;
+    font-weight: 100;
+    font-size: 18px;
+}
+
+.header {
+	height: 140px;
+	text-align: center;
+	box-shadow: 0px 0px 15px #B7CCDC;
+	margin: 0 0 1.5% 0;
+	border-bottom: 1px solid #B7B4DC;
+	position: relative;
+	background-image: linear-gradient(to bottom, rgba(255,255,255,0), rgba(194,220,241,0.6)), linear-gradient(to bottom, rgba(255,255,255,0) 70%, rgba(220,190,215,0.6)), url(../images/whitediamond.png);
+}
+.header-title {
+	font-size: 5em;
+	padding: 0 0 10px 0;
+	bottom: 0;
+	position: absolute;
+	text-align: center;
+	margin-left: 0;
+	margin-right: 0;
+	left: 0;
+	right: 0;
+	color: #fff;
+	text-shadow: 2px 2px #aaa;
+}
+
+.main {
+	columns: 3;	
+	-webkit-columns: 3;
+}
+@media only screen and (max-width: 991px) {
+	.main {
+		columns: 2;
+		-webkit-columns: 2;
+	}
+}
+@media only screen and (max-width: 560px) {
+	.main {
+		columns: initial;
+		-webkit-columns: initial;
+	}
+}
+
+.alert {
+	background-color: #FFFF8E;
+	border-radius: 10px;
+	margin: 2%;
+}
+.alert .title {
+	font-weight: bold;
+}
+
+.box {
+	//float: left;
+	box-sizing: border-box;
+	border: 1px solid #D9D7D7;
+	border-radius: 10px;
+	//width: 30.333333333%;	
+	width: 96%;
+	margin: 0 2% 3% 2%;
+	box-shadow: 1px 1px 5px #B7CCDC;
+	-webkit-column-break-inside: avoid;
+	break-inside: avoid;
+}
+.box h2 {
+	background: linear-gradient(to bottom, #fff, #CFE3F4);
+	font-weight: 200;
+	margin: 0;
+	border-radius: 10px;
+	border-bottom-left-radius: 0px;
+	border-bottom-right-radius: 0px;
+	padding: 10px;
+}
+.box .content {
+	padding: 10px;
+}
+.info {
+	font-size: 30px;
+}
+.info .big {
+	font-size: 1.5em;
+}
+.photo {
+	width: 100%;
+}
+
+table {
+	width: 100%;
+}
+
+iframe.map {
+	width: 100%;
+	height: 300px;
+}

@@ -1,0 +1,1 @@
+Transparency.ApplicationAdapter = DS.FixtureAdapter;

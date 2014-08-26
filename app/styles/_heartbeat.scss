@@ -1,0 +1,72 @@
+.heartbeat {
+	text-align: center;
+	margin-right: auto;
+	margin-left: auto;
+	position: relative;
+}
+.circle1 {
+	border-radius: 500px;
+	background: #FFD7D7;
+	height: 200px;
+	width: 200px;
+	position: relative;
+	margin-right: auto;
+	margin-left: auto;	
+
+	animation-duration: 1.4s;
+	animation-name: circle-color;
+	animation-iteration-count: infinite;
+}
+.circle2 {
+	border-radius: 500px;
+	background: #FF4545;
+	height: 175px;
+	width: 175px;
+	position: relative;
+	top: 12.5px;
+	left: 12.5px;
+
+	animation-duration: 1.4s;
+	animation-name: circle-color2;
+	animation-iteration-count: infinite;	
+}
+.circle3 {
+	border-radius: 500px;
+	background: #600000;
+	height: 150px;
+	width: 150px;
+	position: relative;
+	top: 12.5px;
+	left: 12.5px;
+
+	animation-duration: 1.4s;
+	animation-name: circle-color3;
+	animation-iteration-count: infinite;	
+}
+
+@keyframes circle-color3 {
+	from {
+		background: #600000;
+	}
+	75% {
+		background: #290000;
+	}
+}
+
+@keyframes circle-color2 {
+	from {
+		background: #FF4545;
+	}
+	90% {
+		background: #A12C2C;
+	}
+}
+
+@keyframes circle-color {
+	from {
+		background: #FFD7D7;
+	}
+	95% {
+		background: #CAAAAA;
+	}
+}

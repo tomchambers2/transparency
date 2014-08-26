@@ -1,0 +1,98 @@
+$icon-font-path: "../styles/fonts/"; // Change the path to the fonts
+@import "bootstrap-sass-official/vendor/assets/stylesheets/bootstrap";
+@import url(http://fonts.googleapis.com/css?family=Source+Sans+Pro:200,300,400);
+
+@import 'heartbeat';
+
+/* Put your CSS here 
+html, body {
+    margin: 0px 0;
+    height: 100%;
+    font-family: Source Sans Pro, Sans serif;
+    font-weight: 100;
+    font-size: 16px;
+}
+
+.header {
+	height: 140px;
+	text-align: center;
+	margin: 0 0 1.5% 0;
+	position: relative;
+	background: #1D81FF;
+}
+.header-title {
+	font-size: 5em;
+	padding: 0 0 10px 0;
+	bottom: 0;
+	position: absolute;
+	text-align: center;
+	margin-left: 0;
+	margin-right: 0;
+	left: 0;
+	right: 0;
+	color: #fff;
+}
+
+.main {
+	columns: 3;	
+	-webkit-columns: 3;
+}
+@media only screen and (max-width: 991px) {
+	.main {
+		columns: 2;
+		-webkit-columns: 2;
+	}
+}
+@media only screen and (max-width: 560px) {
+	.main {
+		columns: initial;
+		-webkit-columns: initial;
+	}
+}
+
+.alert {
+	background-color: #FFFF8E;
+	margin: 2%;
+}
+.alert .title {
+	font-weight: bold;
+}
+
+.box {
+	width: 96%;
+	margin: 0 2% 3% 2%;
+	-webkit-column-break-inside: avoid;
+	break-inside: avoid;
+	color: #fff;
+}
+.box h2 {
+	font-weight: 200;
+	margin: 0 0 3px 0;
+	padding: 10px;
+	background: #4A99FF;
+	color: #fff;
+}
+.box .content {
+	padding: 10px;
+	background: #4A99FF;
+}
+.info {
+	font-size: 30px;
+}
+.info .big {
+	font-size: 1.5em;
+}
+.photo {
+	width: 100%;
+	border: 4px solid #fff;
+}
+
+table {
+	width: 100%;
+}
+
+iframe.map {
+	width: 100%;
+	height: 300px;
+}
+*/
